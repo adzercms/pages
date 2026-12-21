@@ -1,5 +1,5 @@
 # adzercms/pages
 
-Site pages: pages of blocks with the live blocks of modules, a header menu, page SEO
+Site pages made of blocks, the header menu, page titles and descriptions for search engines
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
