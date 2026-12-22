@@ -109,6 +109,12 @@
         <target>Button label</target>
       </segment>
     </unit>
+    <unit id="pages.field.card">
+      <segment>
+        <source>pages.field.card</source>
+        <target>Link picture</target>
+      </segment>
+    </unit>
     <unit id="pages.field.cards">
       <segment>
         <source>pages.field.cards</source>
@@ -121,10 +127,22 @@
         <target>Description for search engines</target>
       </segment>
     </unit>
+    <unit id="pages.field.footer_hidden">
+      <segment>
+        <source>pages.field.footer_hidden</source>
+        <target>Without the site footer</target>
+      </segment>
+    </unit>
     <unit id="pages.field.former">
       <segment>
         <source>pages.field.former</source>
         <target>Former addresses</target>
+      </segment>
+    </unit>
+    <unit id="pages.field.header_hidden">
+      <segment>
+        <source>pages.field.header_hidden</source>
+        <target>Without the site header</target>
       </segment>
     </unit>
     <unit id="pages.field.link">
@@ -185,6 +203,12 @@
       <segment>
         <source>pages.field.title</source>
         <target>Title</target>
+      </segment>
+    </unit>
+    <unit id="pages.field.unindexed">
+      <segment>
+        <source>pages.field.unindexed</source>
+        <target>Hide from search engines</target>
       </segment>
     </unit>
     <unit id="pages.flash.added">
@@ -373,12 +397,6 @@
         <target>Address: / or words of lowercase letters, digits and hyphens joined by /</target>
       </segment>
     </unit>
-    <unit id="pages.refusal.picture">
-      <segment>
-        <source>pages.refusal.picture</source>
-        <target>{field}: the picture is not found, upload it again</target>
-      </segment>
-    </unit>
     <unit id="pages.refusal.path_former">
       <segment>
         <source>pages.refusal.path_former</source>
@@ -395,6 +413,12 @@
       <segment>
         <source>pages.refusal.path_route</source>
         <target>Address {path} belongs to a section of the site or the cabinet</target>
+      </segment>
+    </unit>
+    <unit id="pages.refusal.picture">
+      <segment>
+        <source>pages.refusal.picture</source>
+        <target>{field}: the picture is not found, upload it again</target>
       </segment>
     </unit>
     <unit id="pages.refusal.style">
@@ -511,6 +535,12 @@
         <target>Border</target>
       </segment>
     </unit>
+    <unit id="pages.style.group.place">
+      <segment>
+        <source>pages.style.group.place</source>
+        <target>Place</target>
+      </segment>
+    </unit>
     <unit id="pages.style.group.size">
       <segment>
         <source>pages.style.group.size</source>
@@ -527,6 +557,18 @@
       <segment>
         <source>pages.style.group.text</source>
         <target>Text</target>
+      </segment>
+    </unit>
+    <unit id="pages.style.height">
+      <segment>
+        <source>pages.style.height</source>
+        <target>Height</target>
+      </segment>
+    </unit>
+    <unit id="pages.style.left">
+      <segment>
+        <source>pages.style.left</source>
+        <target>From the left</target>
       </segment>
     </unit>
     <unit id="pages.style.letter-spacing">
@@ -607,6 +649,12 @@
         <target>Padding top</target>
       </segment>
     </unit>
+    <unit id="pages.style.position">
+      <segment>
+        <source>pages.style.position</source>
+        <target>Placement</target>
+      </segment>
+    </unit>
     <unit id="pages.style.text-align">
       <segment>
         <source>pages.style.text-align</source>
@@ -623,6 +671,12 @@
       <segment>
         <source>pages.style.text-transform</source>
         <target>Letter case</target>
+      </segment>
+    </unit>
+    <unit id="pages.style.top">
+      <segment>
+        <source>pages.style.top</source>
+        <target>From the top</target>
       </segment>
     </unit>
     <unit id="pages.style.value.100">
@@ -677,6 +731,12 @@
       <segment>
         <source>pages.style.value.900</source>
         <target>900 black</target>
+      </segment>
+    </unit>
+    <unit id="pages.style.value.absolute">
+      <segment>
+        <source>pages.style.value.absolute</source>
+        <target>Free</target>
       </segment>
     </unit>
     <unit id="pages.style.value.auto">
@@ -811,6 +871,12 @@
         <target>Solid</target>
       </segment>
     </unit>
+    <unit id="pages.style.value.static">
+      <segment>
+        <source>pages.style.value.static</source>
+        <target>In the flow</target>
+      </segment>
+    </unit>
     <unit id="pages.style.value.top">
       <segment>
         <source>pages.style.value.top</source>
@@ -839,6 +905,12 @@
       <segment>
         <source>pages.style.width</source>
         <target>Width</target>
+      </segment>
+    </unit>
+    <unit id="pages.style.z-index">
+      <segment>
+        <source>pages.style.z-index</source>
+        <target>Layer</target>
       </segment>
     </unit>
     <unit id="pages.tab.menu">
